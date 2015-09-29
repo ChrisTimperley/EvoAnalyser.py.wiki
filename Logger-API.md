@@ -6,12 +6,12 @@ Through calls to the API, the framework can provide the tool with the informatio
 
 ## Example
 
-```
+```java
 
 # Generate a new log file.
 # The API should take care of writing the correct meta and environment information to
 # the file.
-log_fh = EvoAnalyser.Log(log_fn)
+LogFile log_fh = new LogFile(log_fn)
 log_fh.open()
 ...
 
