@@ -14,15 +14,15 @@ Through calls to the API, the framework can provide the tool with the informatio
  * information to the file.
  */
 
-LogFile log_fh = new LogFile(log_fn)
-log_fh.open()
+LogFile log_fh = new LogFile(log_fn);
+log_fh.open();
 ...
 
 // Perform the actual initialisation process in our code.
 FrameworkPopulation population = initialise();
 
 // Log the initialisation.
-log_fh.begin("intiialisation");
+log_fh.begin("initialisation");
 log_fh.write_individuals_to_property("population" population.individuals);
 log_fh.end("initialisation");
 
