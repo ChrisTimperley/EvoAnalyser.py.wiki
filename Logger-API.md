@@ -18,13 +18,13 @@ LogFile log_fh = new LogFile(log_fn)
 log_fh.open()
 ...
 
-// Log the initialisation process.
-log_fh.begin("initialisation");
+// Perform the actual initialisation process in our code.
+FrameworkPopulation population = initialise();
 
-
-// Inform the logger that initialisation has finished.
-log_fh.end("initialisation")
-
+// Log the initialisation.
+log_fh.begin("intiialisation");
+log_fh.write_individuals_to_property("population" population.individuals);
+log_fh.end("initialisation");
 
 ...
 log_fh.close()
