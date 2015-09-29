@@ -8,9 +8,12 @@ Through calls to the API, the framework can provide the tool with the informatio
 
 ```java
 
-# Generate a new log file.
-# The API should take care of writing the correct meta and environment information to
-# the file.
+/**
+ * Generate a new log file.
+ * The API should take care of writing the correct meta and environment information to
+ * the file.
+ */
+
 LogFile log_fh = new LogFile(log_fn)
 log_fh.open()
 ...
