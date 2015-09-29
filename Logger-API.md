@@ -10,19 +10,19 @@ Through calls to the API, the framework can provide the tool with the informatio
 
 /**
  * Generate a new log file.
- * The API should take care of writing the correct meta and environment information to
- * the file.
+ * The API should take care of writing the correct meta and environment
+ * information to the file.
  */
 
 LogFile log_fh = new LogFile(log_fn)
 log_fh.open()
 ...
 
-# Log the initialisation process.
+// Log the initialisation process.
 log_fh.begin("initialisation");
 
 
-
+// Inform the logger that initialisation has finished.
 log_fh.end("initialisation")
 
 
