@@ -1,3 +1,3 @@
-Rather than forcing each framework writer to implement their own logging system from scratch, in order to export run-time information to the log file in the correct format, we instead provide a very simple logging tool to carry out most of this work.
+Rather than forcing each framework writer to implement their own logging system, in order to produce log files in the correct format, we instead provide a simple logging tool that relieves them of most of this burden.
 
 In the sake of simplicity and maintainability, this logging tool is written in Python, but can be accessed through an API in a number of major languages (integrating languages is easy).
