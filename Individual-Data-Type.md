@@ -1,8 +1,8 @@
 # Individual Data Type
 
 ### Fields
-* genome
-* position
-* deme
-* parents
-* fitness
+* `genome`
+* `position`
+* `deme`
+* `parents`
+* `fitness`
