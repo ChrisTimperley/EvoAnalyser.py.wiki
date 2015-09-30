@@ -3,6 +3,6 @@
 ### Fields
 * `genome`
 * `position`
-* `deme`
+* `deme`, defaults to `0`.
 * `parents`
 * `fitness`
